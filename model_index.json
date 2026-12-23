@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-22T13:16:32.584872Z",
+  "generated_at": "2026-12-23T12:57:23.985926Z",
   "mappings": {
     "diffusion_models/z_image_turbo_bf16.safetensors": "z-image-turbo",
     "text_encoders/qwen_3_4b.safetensors": "z-image-turbo",
