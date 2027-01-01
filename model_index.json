@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-31T13:44:54.925197Z",
+  "generated_at": "2027-01-01T14:17:39.047793Z",
   "mappings": {
     "diffusion_models/wan2.1_t2v_1.3b.safetensors": "wan-2-1-lightweight-1-3b",
     "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors": "wan2-2-ti2v-5b-fp16",
